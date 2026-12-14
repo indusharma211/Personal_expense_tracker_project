@@ -1,0 +1,21 @@
+category_id,category_name,category_group,is_budgeted
+1,Room Rent,EXPENSE,Y
+2,Mess & Tiffin,EXPENSE,Y
+3,Food Outside,EXPENSE,Y
+4,Groceries & Snacks,EXPENSE,Y
+5,Commute,EXPENSE,Y
+6,Books & Stationery,EXPENSE,Y
+7,Printing & Projects,EXPENSE,Y
+8,Mobile & Data,EXPENSE,Y
+9,Subscriptions,EXPENSE,Y
+10,Entertainment & Outings,EXPENSE,Y
+11,Shopping & Clothing,EXPENSE,Y
+12,Health & Pharmacy,EXPENSE,Y
+13,Exams & Courses,EXPENSE,Y
+14,Gifts & Events,EXPENSE,Y
+15,Uncategorised,EXPENSE,N
+16,Allowance,INCOME,N
+17,Tutoring Income,INCOME,N
+18,Scholarship,INCOME,N
+19,Other Income,INCOME,N
+20,Internal Transfer,TRANSFER,N

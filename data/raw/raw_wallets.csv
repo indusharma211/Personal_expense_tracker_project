@@ -1,0 +1,5 @@
+wallet_name,wallet_type,opening_balance
+Bank Account,BANK,"9,000.00"
+UPI Wallet,WALLET,"1,200.00"
+Cash,CASH,600.00
+Canteen Card,PREPAID,400.00

@@ -1,0 +1,639 @@
+txn_id,category,payee,mode,type
+TX00001,Allowance,Parent Allowance,Net Banking,INCOME
+TX00002,Room Rent,PG Rent - Mr. Gupta,Net Banking,EXPENSE
+TX00003,Groceries & Snacks,Zepto,UPI,EXPENSE
+TX00004,Commute,Rapido,UPI,EXPENSE
+TX00005,Mess & Tiffin,Annapurna Mess,Net Banking,EXPENSE
+TX00006,Subscriptions,Spotify,UPI,EXPENSE
+TX00007,Food Outside,Swiggy,UPI,EXPENSE
+TX00008,Shopping & Clothing,Myntra,UPI,EXPENSE
+TX00009,Books & Stationery,Pustak Mahal Bookstore,Debit Card,EXPENSE
+TX00010,Internal Transfer,Wallet Top-up,Net Banking,TRANSFER_OUT
+TX00011,Internal Transfer,Wallet Top-up,UPI,TRANSFER_IN
+TX00012,Commute,Metro Card Recharge,UPI,EXPENSE
+TX00013,Groceries & Snacks,Zepto,UPI,EXPENSE
+TX00014,Subscriptions,YouTube Premium,UPI,EXPENSE
+TX00015,Food Outside,Momos Corner,Cash,EXPENSE
+TX00016,Internal Transfer,Wallet Top-up,Net Banking,TRANSFER_OUT
+TX00017,Internal Transfer,Wallet Top-up,UPI,TRANSFER_IN
+TX00018,Shopping & Clothing,Amazon,UPI,EXPENSE
+TX00019,Uncategorised,Sonu Ji,UPI,EXPENSE
+TX00020,Entertainment & Outings,BookMyShow,UPI,EXPENSE
+TX00021,Commute,Auto Rickshaw,Cash,EXPENSE
+TX00022,Subscriptions,Netflix Share,UPI,EXPENSE
+TX00023,Food Outside,Campus Canteen,Canteen Card,EXPENSE
+TX00024,Internal Transfer,Wallet Top-up,Net Banking,TRANSFER_OUT
+TX00025,Internal Transfer,Wallet Top-up,UPI,TRANSFER_IN
+TX00026,Uncategorised,Kapoor Traders,UPI,EXPENSE
+TX00027,Uncategorised,Raju Bhaiya,UPI,EXPENSE
+TX00028,Food Outside,Swiggy,UPI,EXPENSE
+TX00029,Commute,Ola,UPI,EXPENSE
+TX00030,Printing & Projects,Campus Xerox Shop,Cash,EXPENSE
+TX00031,Printing & Projects,Campus Xerox Shop,Cash,EXPENSE
+TX00032,Internal Transfer,Wallet Top-up,Net Banking,TRANSFER_OUT
+TX00033,Internal Transfer,Wallet Top-up,UPI,TRANSFER_IN
+TX00034,Uncategorised,M/s Verma Sons,UPI,EXPENSE
+TX00035,Internal Transfer,ATM Withdrawal,Debit Card,TRANSFER_OUT
+TX00036,Internal Transfer,ATM Withdrawal,Cash,TRANSFER_IN
+TX00037,Uncategorised,Raju Bhaiya,Cash,EXPENSE
+TX00038,Groceries & Snacks,Zepto,UPI,EXPENSE
+TX00039,Food Outside,Chai Sutta Bar,Cash,EXPENSE
+TX00040,Mobile & Data,Jio Recharge,UPI,EXPENSE
+TX00041,Food Outside,Momos Corner,Cash,EXPENSE
+TX00042,Health & Pharmacy,MedPlus,Cash,EXPENSE
+TX00043,Tutoring Income,Tuition - Math Coaching,UPI,INCOME
+TX00044,Printing & Projects,Campus Xerox Shop,Cash,EXPENSE
+TX00045,Commute,Uber,UPI,EXPENSE
+TX00046,Tutoring Income,Tuition - Ayesha,UPI,INCOME
+TX00047,Commute,Auto Rickshaw,Cash,EXPENSE
+TX00048,Uncategorised,Kapoor Traders,UPI,EXPENSE
+TX00049,Groceries & Snacks,Local Kirana,Cash,EXPENSE
+TX00050,Commute,Uber,UPI,EXPENSE
+TX00051,Groceries & Snacks,Zepto,UPI,EXPENSE
+TX00052,Commute,Auto Rickshaw,Cash,EXPENSE
+TX00053,Food Outside,Swiggy,UPI,EXPENSE
+TX00054,Commute,Auto Rickshaw,Cash,EXPENSE
+TX00055,Food Outside,Swiggy,UPI,EXPENSE
+TX00056,Allowance,Parent Allowance,Net Banking,INCOME
+TX00057,Room Rent,PG Rent - Mr. Gupta,Net Banking,EXPENSE
+TX00058,Internal Transfer,ATM Withdrawal,Debit Card,TRANSFER_OUT
+TX00059,Internal Transfer,ATM Withdrawal,Cash,TRANSFER_IN
+TX00060,Food Outside,Chai Sutta Bar,Cash,EXPENSE
+TX00061,Subscriptions,Spotify,UPI,EXPENSE
+TX00062,Uncategorised,S K Enterprises,Cash,EXPENSE
+TX00063,Food Outside,Campus Canteen,Canteen Card,EXPENSE
+TX00064,Food Outside,Momos Corner,Cash,EXPENSE
+TX00065,Mess & Tiffin,Annapurna Mess,Net Banking,EXPENSE
+TX00066,Shopping & Clothing,Amazon,UPI,EXPENSE
+TX00067,Food Outside,Refund - Swiggy,UPI,REFUND
+TX00068,Food Outside,Zomato,UPI,EXPENSE
+TX00069,Entertainment & Outings,PVR Cinemas,UPI,EXPENSE
+TX00070,Commute,Rapido,UPI,EXPENSE
+TX00071,Subscriptions,YouTube Premium,UPI,EXPENSE
+TX00072,Internal Transfer,Wallet Top-up,Net Banking,TRANSFER_OUT
+TX00073,Internal Transfer,Wallet Top-up,UPI,TRANSFER_IN
+TX00074,Gifts & Events,Rakhi Gift,UPI,EXPENSE
+TX00075,Groceries & Snacks,Zepto,UPI,EXPENSE
+TX00076,Shopping & Clothing,Refund - Amazon,UPI,REFUND
+TX00077,Tutoring Income,Tuition - Math Coaching,UPI,INCOME
+TX00078,Food Outside,Chai Sutta Bar,Cash,EXPENSE
+TX00079,Food Outside,Campus Canteen,Canteen Card,EXPENSE
+TX00080,Uncategorised,Shop 14 Sector 62,Cash,EXPENSE
+TX00081,Food Outside,Chai Sutta Bar,Cash,EXPENSE
+TX00082,Entertainment & Outings,BookMyShow,UPI,EXPENSE
+TX00083,Food Outside,Swiggy,UPI,EXPENSE
+TX00084,Books & Stationery,Sharma Stationers,UPI,EXPENSE
+TX00085,Subscriptions,Netflix Share,UPI,EXPENSE
+TX00086,Printing & Projects,Print Hub,UPI,EXPENSE
+TX00087,Mobile & Data,Jio Recharge,UPI,EXPENSE
+TX00088,Uncategorised,Gupta Ji Store,Cash,EXPENSE
+TX00089,Commute,Auto Rickshaw,Cash,EXPENSE
+TX00090,Printing & Projects,Print Hub,UPI,EXPENSE
+TX00091,Internal Transfer,ATM Withdrawal,Debit Card,TRANSFER_OUT
+TX00092,Internal Transfer,ATM Withdrawal,Cash,TRANSFER_IN
+TX00093,Health & Pharmacy,Apollo Pharmacy,Cash,EXPENSE
+TX00094,Tutoring Income,Tuition - Rohit,UPI,INCOME
+TX00095,Commute,Auto Rickshaw,Cash,EXPENSE
+TX00096,Food Outside,Momos Corner,Cash,EXPENSE
+TX00097,Groceries & Snacks,Zepto,UPI,EXPENSE
+TX00098,Food Outside,Dominos,UPI,EXPENSE
+TX00099,Printing & Projects,Campus Xerox Shop,Cash,EXPENSE
+TX00100,Groceries & Snacks,Zepto,UPI,EXPENSE
+TX00101,Commute,Ola,UPI,EXPENSE
+TX00102,Food Outside,Chai Sutta Bar,Cash,EXPENSE
+TX00103,Shopping & Clothing,Decathlon,Debit Card,EXPENSE
+TX00104,Tutoring Income,Tuition - Ayesha,UPI,INCOME
+TX00105,Commute,Auto Rickshaw,Cash,EXPENSE
+TX00106,Food Outside,Campus Canteen,Canteen Card,EXPENSE
+TX00107,Commute,Auto Rickshaw,Cash,EXPENSE
+TX00108,Food Outside,Swiggy,UPI,EXPENSE
+TX00109,Food Outside,Zomato,UPI,EXPENSE
+TX00110,Tutoring Income,Tuition - Rohit,UPI,INCOME
+TX00111,Entertainment & Outings,Gaming Cafe,Cash,EXPENSE
+TX00112,Allowance,Parent Allowance,Net Banking,INCOME
+TX00113,Room Rent,PG Rent - Mr. Gupta,Net Banking,EXPENSE
+TX00114,Food Outside,Refund - Swiggy,UPI,REFUND
+TX00115,Food Outside,Chai Sutta Bar,Cash,EXPENSE
+TX00116,Shopping & Clothing,Amazon,UPI,EXPENSE
+TX00117,Subscriptions,Spotify,UPI,EXPENSE
+TX00118,Commute,Metro Card Recharge,UPI,EXPENSE
+TX00119,Shopping & Clothing,Refund - Amazon,UPI,REFUND
+TX00120,Mess & Tiffin,Annapurna Mess,Net Banking,EXPENSE
+TX00121,Commute,Uber,UPI,EXPENSE
+TX00122,Books & Stationery,Sharma Stationers,Cash,EXPENSE
+TX00123,Internal Transfer,ATM Withdrawal,Debit Card,TRANSFER_OUT
+TX00124,Internal Transfer,ATM Withdrawal,Cash,TRANSFER_IN
+TX00125,Groceries & Snacks,Local Kirana,Cash,EXPENSE
+TX00126,Internal Transfer,Canteen Card Recharge,Net Banking,TRANSFER_OUT
+TX00127,Internal Transfer,Canteen Card Recharge,Canteen Card,TRANSFER_IN
+TX00128,Food Outside,Campus Canteen,Canteen Card,EXPENSE
+TX00129,Subscriptions,YouTube Premium,UPI,EXPENSE
+TX00130,Food Outside,Zomato,UPI,EXPENSE
+TX00131,Commute,Auto Rickshaw,Cash,EXPENSE
+TX00132,Commute,Auto Rickshaw,Cash,EXPENSE
+TX00133,Scholarship,Merit Scholarship - Instalment 1,Net Banking,INCOME
+TX00134,Tutoring Income,Tuition - Math Coaching,UPI,INCOME
+TX00135,Exams & Courses,Udemy,UPI,EXPENSE
+TX00136,Commute,Metro Card Recharge,UPI,EXPENSE
+TX00137,Subscriptions,Netflix Share,UPI,EXPENSE
+TX00138,Tutoring Income,Tuition - Math Coaching,UPI,INCOME
+TX00139,Commute,Uber,UPI,EXPENSE
+TX00140,Commute,Auto Rickshaw,Cash,EXPENSE
+TX00141,Commute,Auto Rickshaw,Cash,EXPENSE
+TX00142,Food Outside,Momos Corner,Cash,EXPENSE
+TX00143,Tutoring Income,Tuition - Ayesha,UPI,INCOME
+TX00144,Printing & Projects,Print Hub,UPI,EXPENSE
+TX00145,Entertainment & Outings,PVR Cinemas,UPI,EXPENSE
+TX00146,Groceries & Snacks,Zepto,UPI,EXPENSE
+TX00147,Entertainment & Outings,PVR Cinemas,UPI,EXPENSE
+TX00148,Books & Stationery,Pustak Mahal Bookstore,Cash,EXPENSE
+TX00149,Commute,Auto Rickshaw,Cash,EXPENSE
+TX00150,Food Outside,Zomato,UPI,EXPENSE
+TX00151,Internal Transfer,ATM Withdrawal,Debit Card,TRANSFER_OUT
+TX00152,Internal Transfer,ATM Withdrawal,Cash,TRANSFER_IN
+TX00153,Commute,Auto Rickshaw,Cash,EXPENSE
+TX00154,Subscriptions,Canva Pro,UPI,EXPENSE
+TX00155,Commute,Ola,UPI,EXPENSE
+TX00156,Food Outside,Swiggy,UPI,EXPENSE
+TX00157,Entertainment & Outings,Gaming Cafe,UPI,EXPENSE
+TX00158,Mobile & Data,Jio Recharge,UPI,EXPENSE
+TX00159,Food Outside,Refund - Zomato,UPI,REFUND
+TX00160,Tutoring Income,Tuition - Rohit,UPI,INCOME
+TX00161,Entertainment & Outings,PVR Cinemas,UPI,EXPENSE
+TX00162,Food Outside,Momos Corner,Cash,EXPENSE
+TX00163,Printing & Projects,Campus Xerox Shop,Cash,EXPENSE
+TX00164,Food Outside,Zomato,UPI,EXPENSE
+TX00165,Printing & Projects,Campus Xerox Shop,Cash,EXPENSE
+TX00166,Room Rent,PG Rent - Mr. Gupta,Net Banking,EXPENSE
+TX00167,Other Income,Savings Interest,Net Banking,INCOME
+TX00168,Allowance,Parent Allowance,Net Banking,INCOME
+TX00169,Printing & Projects,Campus Xerox Shop,Cash,EXPENSE
+TX00170,Food Outside,Swiggy,UPI,EXPENSE
+TX00171,Commute,Auto Rickshaw,Cash,EXPENSE
+TX00172,Subscriptions,Spotify,UPI,EXPENSE
+TX00173,Uncategorised,Kapoor Traders,UPI,EXPENSE
+TX00174,Printing & Projects,Print Hub,UPI,EXPENSE
+TX00175,Books & Stationery,Pustak Mahal Bookstore,Cash,EXPENSE
+TX00176,Groceries & Snacks,Local Kirana,Cash,EXPENSE
+TX00177,Commute,Auto Rickshaw,Cash,EXPENSE
+TX00178,Mess & Tiffin,Annapurna Mess,Net Banking,EXPENSE
+TX00179,Food Outside,Campus Canteen,Canteen Card,EXPENSE
+TX00180,Food Outside,Swiggy,UPI,EXPENSE
+TX00181,Books & Stationery,Pustak Mahal Bookstore,UPI,EXPENSE
+TX00182,Commute,Auto Rickshaw,Cash,EXPENSE
+TX00183,Subscriptions,YouTube Premium,UPI,EXPENSE
+TX00184,Internal Transfer,ATM Withdrawal,Debit Card,TRANSFER_OUT
+TX00185,Internal Transfer,ATM Withdrawal,Cash,TRANSFER_IN
+TX00186,Commute,Auto Rickshaw,Cash,EXPENSE
+TX00187,Commute,Auto Rickshaw,Cash,EXPENSE
+TX00188,Books & Stationery,Sharma Stationers,Cash,EXPENSE
+TX00189,Printing & Projects,Campus Xerox Shop,Cash,EXPENSE
+TX00190,Tutoring Income,Tuition - Rohit,UPI,INCOME
+TX00191,Subscriptions,Netflix Share,UPI,EXPENSE
+TX00192,Commute,Auto Rickshaw,Cash,EXPENSE
+TX00193,Commute,Auto Rickshaw,Cash,EXPENSE
+TX00194,Allowance,Parent Allowance - Festival Bonus,Net Banking,INCOME
+TX00195,Uncategorised,Sonu Ji,UPI,EXPENSE
+TX00196,Uncategorised,M/s Verma Sons,UPI,EXPENSE
+TX00197,Entertainment & Outings,BookMyShow,UPI,EXPENSE
+TX00198,Commute,Metro Card Recharge,UPI,EXPENSE
+TX00199,Commute,Auto Rickshaw,Cash,EXPENSE
+TX00200,Gifts & Events,Diwali Gift Hamper,UPI,EXPENSE
+TX00201,Shopping & Clothing,Myntra,UPI,EXPENSE
+TX00202,Groceries & Snacks,Blinkit,UPI,EXPENSE
+TX00203,Mobile & Data,Jio Recharge,UPI,EXPENSE
+TX00204,Tutoring Income,Tuition - Ayesha,UPI,INCOME
+TX00205,Food Outside,Chai Sutta Bar,Cash,EXPENSE
+TX00206,Groceries & Snacks,Local Kirana,Cash,EXPENSE
+TX00207,Food Outside,Swiggy,UPI,EXPENSE
+TX00208,Health & Pharmacy,Apollo Pharmacy,UPI,EXPENSE
+TX00209,Entertainment & Outings,Weekend Trip - Rishikesh,UPI,EXPENSE
+TX00210,Groceries & Snacks,Local Kirana,Cash,EXPENSE
+TX00211,Entertainment & Outings,BookMyShow,UPI,EXPENSE
+TX00212,Allowance,Parent Allowance,Net Banking,INCOME
+TX00213,Printing & Projects,Print Hub,UPI,EXPENSE
+TX00214,Room Rent,PG Rent - Mr. Gupta,Net Banking,EXPENSE
+TX00215,Commute,Auto Rickshaw,Cash,EXPENSE
+TX00216,Food Outside,Zomato,UPI,EXPENSE
+TX00217,Internal Transfer,Wallet Top-up,Net Banking,TRANSFER_OUT
+TX00218,Internal Transfer,Wallet Top-up,UPI,TRANSFER_IN
+TX00219,Shopping & Clothing,Amazon,UPI,EXPENSE
+TX00220,Subscriptions,Spotify,UPI,EXPENSE
+TX00221,Entertainment & Outings,Refund - Weekend Trip - Rishikesh,UPI,REFUND
+TX00222,Internal Transfer,ATM Withdrawal,Debit Card,TRANSFER_OUT
+TX00223,Internal Transfer,ATM Withdrawal,Cash,TRANSFER_IN
+TX00224,Printing & Projects,Campus Xerox Shop,Cash,EXPENSE
+TX00225,Food Outside,Campus Canteen,Canteen Card,EXPENSE
+TX00226,Mess & Tiffin,Annapurna Mess,Net Banking,EXPENSE
+TX00227,Food Outside,Dominos,UPI,EXPENSE
+TX00228,Entertainment & Outings,BookMyShow,UPI,EXPENSE
+TX00229,Subscriptions,YouTube Premium,UPI,EXPENSE
+TX00230,Uncategorised,M/s Verma Sons,UPI,EXPENSE
+TX00231,Exams & Courses,University Exam Fee,Net Banking,EXPENSE
+TX00232,Groceries & Snacks,Blinkit,UPI,EXPENSE
+TX00233,Food Outside,Refund - Dominos,UPI,REFUND
+TX00234,Food Outside,Chai Sutta Bar,Cash,EXPENSE
+TX00235,Shopping & Clothing,Amazon,UPI,EXPENSE
+TX00236,Groceries & Snacks,Zepto,UPI,EXPENSE
+TX00237,Uncategorised,Refund - Unknown Store,UPI,REFUND
+TX00238,Food Outside,Swiggy,UPI,EXPENSE
+TX00239,Entertainment & Outings,Gaming Cafe,UPI,EXPENSE
+TX00240,Internal Transfer,Wallet Top-up,Net Banking,TRANSFER_OUT
+TX00241,Internal Transfer,Wallet Top-up,UPI,TRANSFER_IN
+TX00242,Shopping & Clothing,Amazon,UPI,EXPENSE
+TX00243,Mobile & Data,Jio Data Booster,UPI,EXPENSE
+TX00244,Subscriptions,Netflix Share,UPI,EXPENSE
+TX00245,Shopping & Clothing,Refund - Amazon,UPI,REFUND
+TX00246,Food Outside,Zomato,UPI,EXPENSE
+TX00247,Food Outside,Campus Canteen,Canteen Card,EXPENSE
+TX00248,Commute,Metro Card Recharge,UPI,EXPENSE
+TX00249,Gifts & Events,Gift Shop,UPI,EXPENSE
+TX00250,Food Outside,Chai Sutta Bar,Cash,EXPENSE
+TX00251,Tutoring Income,Tuition - Rohit,UPI,INCOME
+TX00252,Groceries & Snacks,Zepto,UPI,EXPENSE
+TX00253,Commute,Ola,UPI,EXPENSE
+TX00254,Mobile & Data,Jio Recharge,UPI,EXPENSE
+TX00255,Food Outside,Zomato,UPI,EXPENSE
+TX00256,Tutoring Income,Tuition - Ayesha,UPI,INCOME
+TX00257,Groceries & Snacks,Local Kirana,Cash,EXPENSE
+TX00258,Food Outside,Campus Canteen,Canteen Card,EXPENSE
+TX00259,Commute,Rapido,UPI,EXPENSE
+TX00260,Internal Transfer,Canteen Card Recharge,Net Banking,TRANSFER_OUT
+TX00261,Internal Transfer,Canteen Card Recharge,Canteen Card,TRANSFER_IN
+TX00262,Food Outside,Campus Canteen,Canteen Card,EXPENSE
+TX00263,Gifts & Events,Birthday Party Contribution,UPI,EXPENSE
+TX00264,Shopping & Clothing,Amazon,UPI,EXPENSE
+TX00265,Printing & Projects,Campus Xerox Shop,Cash,EXPENSE
+TX00266,Printing & Projects,Campus Xerox Shop,Cash,EXPENSE
+TX00267,Uncategorised,S K Enterprises,UPI,EXPENSE
+TX00268,Food Outside,Momos Corner,Cash,EXPENSE
+TX00269,Printing & Projects,Campus Xerox Shop,Cash,EXPENSE
+TX00270,Health & Pharmacy,Campus Clinic,Cash,EXPENSE
+TX00271,Printing & Projects,Print Hub,UPI,EXPENSE
+TX00272,Food Outside,Dominos,UPI,EXPENSE
+TX00273,Commute,Rapido,UPI,EXPENSE
+TX00274,Allowance,Parent Allowance,Net Banking,INCOME
+TX00275,Room Rent,PG Rent - Mr. Gupta,Net Banking,EXPENSE
+TX00276,Food Outside,Momos Corner,Cash,EXPENSE
+TX00277,Food Outside,Campus Canteen,Canteen Card,EXPENSE
+TX00278,Uncategorised,Gupta Ji Store,UPI,EXPENSE
+TX00279,Subscriptions,Spotify,UPI,EXPENSE
+TX00280,Printing & Projects,Print Hub,UPI,EXPENSE
+TX00281,Food Outside,Refund - Dominos,UPI,REFUND
+TX00282,Internal Transfer,ATM Withdrawal,Debit Card,TRANSFER_OUT
+TX00283,Internal Transfer,ATM Withdrawal,Cash,TRANSFER_IN
+TX00284,Printing & Projects,Campus Xerox Shop,Cash,EXPENSE
+TX00285,Mess & Tiffin,Annapurna Mess,Net Banking,EXPENSE
+TX00286,Printing & Projects,Campus Xerox Shop,Cash,EXPENSE
+TX00287,Commute,Uber,UPI,EXPENSE
+TX00288,Groceries & Snacks,Blinkit,UPI,EXPENSE
+TX00289,Uncategorised,M/s Verma Sons,Cash,EXPENSE
+TX00290,Subscriptions,YouTube Premium,UPI,EXPENSE
+TX00291,Internal Transfer,Wallet Top-up,Net Banking,TRANSFER_OUT
+TX00292,Internal Transfer,Wallet Top-up,UPI,TRANSFER_IN
+TX00293,Food Outside,Swiggy,UPI,EXPENSE
+TX00294,Shopping & Clothing,Zudio,Debit Card,EXPENSE
+TX00295,Groceries & Snacks,Blinkit,UPI,EXPENSE
+TX00296,Food Outside,Campus Canteen,Canteen Card,EXPENSE
+TX00297,Uncategorised,Raju Bhaiya,UPI,EXPENSE
+TX00298,Subscriptions,Netflix Share,UPI,EXPENSE
+TX00299,Printing & Projects,Campus Xerox Shop,Cash,EXPENSE
+TX00300,Commute,Uber,UPI,EXPENSE
+TX00301,Internal Transfer,Wallet Top-up,Net Banking,TRANSFER_OUT
+TX00302,Internal Transfer,Wallet Top-up,UPI,TRANSFER_IN
+TX00303,Uncategorised,Gupta Ji Store,UPI,EXPENSE
+TX00304,Groceries & Snacks,Blinkit,UPI,EXPENSE
+TX00305,Food Outside,Chai Sutta Bar,Cash,EXPENSE
+TX00306,Food Outside,Campus Canteen,Canteen Card,EXPENSE
+TX00307,Entertainment & Outings,BookMyShow,UPI,EXPENSE
+TX00308,Mobile & Data,Jio Recharge,UPI,EXPENSE
+TX00309,Tutoring Income,Tuition - Ayesha,UPI,INCOME
+TX00310,Food Outside,Swiggy,UPI,EXPENSE
+TX00311,Food Outside,Campus Canteen,Canteen Card,EXPENSE
+TX00312,Groceries & Snacks,Local Kirana,Cash,EXPENSE
+TX00313,Food Outside,Campus Canteen,Canteen Card,EXPENSE
+TX00314,Entertainment & Outings,Steam,Debit Card,EXPENSE
+TX00315,Commute,Auto Rickshaw,Cash,EXPENSE
+TX00316,Food Outside,Dominos,UPI,EXPENSE
+TX00317,Tutoring Income,Tuition - Ayesha,UPI,INCOME
+TX00318,Tutoring Income,Tuition - Neha,UPI,INCOME
+TX00319,Internal Transfer,Canteen Card Recharge,Net Banking,TRANSFER_OUT
+TX00320,Internal Transfer,Canteen Card Recharge,Canteen Card,TRANSFER_IN
+TX00321,Food Outside,Campus Canteen,Canteen Card,EXPENSE
+TX00322,Commute,Auto Rickshaw,Cash,EXPENSE
+TX00323,Shopping & Clothing,Zudio,Debit Card,EXPENSE
+TX00324,Commute,Metro Card Recharge,UPI,EXPENSE
+TX00325,Food Outside,Swiggy,UPI,EXPENSE
+TX00326,Commute,Auto Rickshaw,Cash,EXPENSE
+TX00327,Other Income,Savings Interest,Net Banking,INCOME
+TX00328,Allowance,Parent Allowance,Net Banking,INCOME
+TX00329,Printing & Projects,Campus Xerox Shop,Cash,EXPENSE
+TX00330,Room Rent,PG Rent - Mr. Gupta,Net Banking,EXPENSE
+TX00331,Commute,Uber,UPI,EXPENSE
+TX00332,Subscriptions,Spotify,UPI,EXPENSE
+TX00333,Food Outside,Swiggy,UPI,EXPENSE
+TX00334,Shopping & Clothing,Flipkart,UPI,EXPENSE
+TX00335,Mess & Tiffin,Annapurna Mess,Net Banking,EXPENSE
+TX00336,Internal Transfer,ATM Withdrawal,Debit Card,TRANSFER_OUT
+TX00337,Internal Transfer,ATM Withdrawal,Cash,TRANSFER_IN
+TX00338,Groceries & Snacks,Local Kirana,Cash,EXPENSE
+TX00339,Food Outside,Chai Sutta Bar,Cash,EXPENSE
+TX00340,Food Outside,Dominos,UPI,EXPENSE
+TX00341,Subscriptions,YouTube Premium,UPI,EXPENSE
+TX00342,Food Outside,Zomato,UPI,EXPENSE
+TX00343,Groceries & Snacks,Local Kirana,Cash,EXPENSE
+TX00344,Exams & Courses,Udemy,UPI,EXPENSE
+TX00345,Food Outside,Dominos,UPI,EXPENSE
+TX00346,Commute,Uber,UPI,EXPENSE
+TX00347,Uncategorised,Kapoor Traders,UPI,EXPENSE
+TX00348,Internal Transfer,Wallet Top-up,Net Banking,TRANSFER_OUT
+TX00349,Internal Transfer,Wallet Top-up,UPI,TRANSFER_IN
+TX00350,Entertainment & Outings,PVR Cinemas,UPI,EXPENSE
+TX00351,Books & Stationery,Sharma Stationers,UPI,EXPENSE
+TX00352,Subscriptions,Netflix Share,UPI,EXPENSE
+TX00353,Food Outside,Zomato,UPI,EXPENSE
+TX00354,Books & Stationery,Pustak Mahal Bookstore,Debit Card,EXPENSE
+TX00355,Internal Transfer,Wallet Top-up,Net Banking,TRANSFER_OUT
+TX00356,Internal Transfer,Wallet Top-up,UPI,TRANSFER_IN
+TX00357,Shopping & Clothing,Amazon,UPI,EXPENSE
+TX00358,Commute,Metro Card Recharge,UPI,EXPENSE
+TX00359,Uncategorised,Sonu Ji,UPI,EXPENSE
+TX00360,Mobile & Data,Jio Recharge,UPI,EXPENSE
+TX00361,Groceries & Snacks,Local Kirana,Cash,EXPENSE
+TX00362,Subscriptions,Canva Pro,UPI,EXPENSE
+TX00363,Uncategorised,Ravi Anna,Cash,EXPENSE
+TX00364,Commute,Rapido,UPI,EXPENSE
+TX00365,Tutoring Income,Tuition - Ayesha,UPI,INCOME
+TX00366,Shopping & Clothing,Decathlon,Debit Card,EXPENSE
+TX00367,Commute,Ola,UPI,EXPENSE
+TX00368,Food Outside,Swiggy,UPI,EXPENSE
+TX00369,Food Outside,Chai Sutta Bar,Cash,EXPENSE
+TX00370,Health & Pharmacy,Apollo Pharmacy,Cash,EXPENSE
+TX00371,Health & Pharmacy,Campus Clinic,Cash,EXPENSE
+TX00372,Gifts & Events,Gift Shop,UPI,EXPENSE
+TX00373,Tutoring Income,Tuition - Math Coaching,UPI,INCOME
+TX00374,Gifts & Events,Gift Shop,UPI,EXPENSE
+TX00375,Tutoring Income,Tuition - Ayesha,UPI,INCOME
+TX00376,Shopping & Clothing,Myntra,UPI,EXPENSE
+TX00377,Gifts & Events,Birthday Party Contribution,UPI,EXPENSE
+TX00378,Entertainment & Outings,BookMyShow,UPI,EXPENSE
+TX00379,Groceries & Snacks,Blinkit,UPI,EXPENSE
+TX00380,Allowance,Parent Allowance,Net Banking,INCOME
+TX00381,Room Rent,PG Rent - Mr. Gupta,Net Banking,EXPENSE
+TX00382,Exams & Courses,Refund - Udemy,UPI,REFUND
+TX00383,Mess & Tiffin,Annapurna Mess,Net Banking,EXPENSE
+TX00384,Subscriptions,Spotify,UPI,EXPENSE
+TX00385,Commute,Metro Card Recharge,UPI,EXPENSE
+TX00386,Food Outside,Zomato,UPI,EXPENSE
+TX00387,Food Outside,Campus Canteen,Canteen Card,EXPENSE
+TX00388,Food Outside,Zomato,UPI,EXPENSE
+TX00389,Tutoring Income,Tuition - Neha,UPI,INCOME
+TX00390,Entertainment & Outings,PVR Cinemas,UPI,EXPENSE
+TX00391,Entertainment & Outings,PVR Cinemas,UPI,EXPENSE
+TX00392,Internal Transfer,Wallet Top-up,Net Banking,TRANSFER_OUT
+TX00393,Internal Transfer,Wallet Top-up,UPI,TRANSFER_IN
+TX00394,Entertainment & Outings,Weekend Trip - Rishikesh,UPI,EXPENSE
+TX00395,Groceries & Snacks,Blinkit,UPI,EXPENSE
+TX00396,Books & Stationery,Sharma Stationers,UPI,EXPENSE
+TX00397,Shopping & Clothing,Decathlon,Debit Card,EXPENSE
+TX00398,Subscriptions,YouTube Premium,UPI,EXPENSE
+TX00399,Entertainment & Outings,Refund - PVR Cinemas,UPI,REFUND
+TX00400,Shopping & Clothing,Zudio,Debit Card,EXPENSE
+TX00401,Food Outside,Campus Canteen,Canteen Card,EXPENSE
+TX00402,Entertainment & Outings,PVR Cinemas,UPI,EXPENSE
+TX00403,Food Outside,Swiggy,UPI,EXPENSE
+TX00404,Internal Transfer,Wallet Top-up,Net Banking,TRANSFER_OUT
+TX00405,Internal Transfer,Wallet Top-up,UPI,TRANSFER_IN
+TX00406,Groceries & Snacks,Blinkit,UPI,EXPENSE
+TX00407,Gifts & Events,Fest Registration,UPI,EXPENSE
+TX00408,Subscriptions,Netflix Share,UPI,EXPENSE
+TX00409,Entertainment & Outings,BookMyShow,UPI,EXPENSE
+TX00410,Internal Transfer,Wallet Top-up,Net Banking,TRANSFER_OUT
+TX00411,Internal Transfer,Wallet Top-up,UPI,TRANSFER_IN
+TX00412,Entertainment & Outings,PVR Cinemas,UPI,EXPENSE
+TX00413,Entertainment & Outings,Refund - PVR Cinemas,UPI,REFUND
+TX00414,Food Outside,Campus Canteen,Canteen Card,EXPENSE
+TX00415,Uncategorised,Raju Bhaiya,UPI,EXPENSE
+TX00416,Internal Transfer,ATM Withdrawal,Debit Card,TRANSFER_OUT
+TX00417,Internal Transfer,ATM Withdrawal,Cash,TRANSFER_IN
+TX00418,Uncategorised,Shop 14 Sector 62,Cash,EXPENSE
+TX00419,Food Outside,Chai Sutta Bar,Cash,EXPENSE
+TX00420,Food Outside,Zomato,UPI,EXPENSE
+TX00421,Scholarship,Merit Scholarship - Instalment 2,Net Banking,INCOME
+TX00422,Shopping & Clothing,Myntra,UPI,EXPENSE
+TX00423,Commute,Metro Card Recharge,UPI,EXPENSE
+TX00424,Entertainment & Outings,Gaming Cafe,UPI,EXPENSE
+TX00425,Commute,Metro Card Recharge,UPI,EXPENSE
+TX00426,Food Outside,Campus Canteen,Canteen Card,EXPENSE
+TX00427,Shopping & Clothing,Refund - Myntra,UPI,REFUND
+TX00428,Other Income,Hackathon Prize - Campus Fest,UPI,INCOME
+TX00429,Entertainment & Outings,PVR Cinemas,UPI,EXPENSE
+TX00430,Tutoring Income,Tuition - Math Coaching,UPI,INCOME
+TX00431,Food Outside,Swiggy,UPI,EXPENSE
+TX00432,Mobile & Data,Jio Recharge,UPI,EXPENSE
+TX00433,Food Outside,Zomato,UPI,EXPENSE
+TX00434,Commute,Auto Rickshaw,Cash,EXPENSE
+TX00435,Commute,Metro Card Recharge,UPI,EXPENSE
+TX00436,Printing & Projects,Print Hub,UPI,EXPENSE
+TX00437,Tutoring Income,Tuition - Ayesha,UPI,INCOME
+TX00438,Food Outside,Zomato,UPI,EXPENSE
+TX00439,Food Outside,Campus Canteen,Canteen Card,EXPENSE
+TX00440,Allowance,Parent Allowance,Net Banking,INCOME
+TX00441,Room Rent,PG Rent - Mr. Gupta,Net Banking,EXPENSE
+TX00442,Printing & Projects,Print Hub,UPI,EXPENSE
+TX00443,Subscriptions,Spotify,UPI,EXPENSE
+TX00444,Tutoring Income,Tuition - Ayesha,UPI,INCOME
+TX00445,Mess & Tiffin,Annapurna Mess,Net Banking,EXPENSE
+TX00446,Commute,Uber,UPI,EXPENSE
+TX00447,Tutoring Income,Tuition - Ayesha,UPI,INCOME
+TX00448,Shopping & Clothing,Myntra,UPI,EXPENSE
+TX00449,Printing & Projects,Print Hub,UPI,EXPENSE
+TX00450,Food Outside,Momos Corner,Cash,EXPENSE
+TX00451,Food Outside,Momos Corner,Cash,EXPENSE
+TX00452,Subscriptions,YouTube Premium,UPI,EXPENSE
+TX00453,Internal Transfer,Canteen Card Recharge,Net Banking,TRANSFER_OUT
+TX00454,Internal Transfer,Canteen Card Recharge,Canteen Card,TRANSFER_IN
+TX00455,Food Outside,Campus Canteen,Canteen Card,EXPENSE
+TX00456,Commute,Auto Rickshaw,Cash,EXPENSE
+TX00457,Uncategorised,Raju Bhaiya,Cash,EXPENSE
+TX00458,Uncategorised,Refund - Unknown Store,UPI,REFUND
+TX00459,Exams & Courses,Coursera,Debit Card,EXPENSE
+TX00460,Printing & Projects,Print Hub,UPI,EXPENSE
+TX00461,Printing & Projects,Campus Xerox Shop,Cash,EXPENSE
+TX00462,Food Outside,Subway,Debit Card,EXPENSE
+TX00463,Food Outside,Campus Canteen,Canteen Card,EXPENSE
+TX00464,Food Outside,Subway,Debit Card,EXPENSE
+TX00465,Entertainment & Outings,PVR Cinemas,UPI,EXPENSE
+TX00466,Food Outside,Swiggy,UPI,EXPENSE
+TX00467,Entertainment & Outings,Refund - PVR Cinemas,UPI,REFUND
+TX00468,Tutoring Income,Tuition - Ayesha,UPI,INCOME
+TX00469,Tutoring Income,Tuition - Rohit,UPI,INCOME
+TX00470,Uncategorised,Kapoor Traders,Cash,EXPENSE
+TX00471,Subscriptions,Netflix Share,UPI,EXPENSE
+TX00472,Food Outside,Swiggy,UPI,EXPENSE
+TX00473,Food Outside,Chai Sutta Bar,Cash,EXPENSE
+TX00474,Food Outside,Refund - Swiggy,UPI,REFUND
+TX00475,Internal Transfer,ATM Withdrawal,Debit Card,TRANSFER_OUT
+TX00476,Internal Transfer,ATM Withdrawal,Cash,TRANSFER_IN
+TX00477,Uncategorised,Gupta Ji Store,Cash,EXPENSE
+TX00478,Food Outside,Subway,Debit Card,EXPENSE
+TX00479,Food Outside,Refund - Subway,Debit Card,REFUND
+TX00480,Mobile & Data,Jio Recharge,UPI,EXPENSE
+TX00481,Printing & Projects,Print Hub,UPI,EXPENSE
+TX00482,Food Outside,Dominos,UPI,EXPENSE
+TX00483,Uncategorised,Ravi Anna,Cash,EXPENSE
+TX00484,Commute,Auto Rickshaw,Cash,EXPENSE
+TX00485,Gifts & Events,Gift Shop,UPI,EXPENSE
+TX00486,Entertainment & Outings,Weekend Trip - Jaipur,UPI,EXPENSE
+TX00487,Commute,Metro Card Recharge,UPI,EXPENSE
+TX00488,Food Outside,Zomato,UPI,EXPENSE
+TX00489,Shopping & Clothing,Zudio,Debit Card,EXPENSE
+TX00490,Printing & Projects,Robu Electronics,Debit Card,EXPENSE
+TX00491,Shopping & Clothing,Zudio,Debit Card,EXPENSE
+TX00492,Other Income,Savings Interest,Net Banking,INCOME
+TX00493,Allowance,Parent Allowance,Net Banking,INCOME
+TX00494,Room Rent,PG Rent - Mr. Gupta,Net Banking,EXPENSE
+TX00495,Groceries & Snacks,Zepto,UPI,EXPENSE
+TX00496,Subscriptions,Spotify,UPI,EXPENSE
+TX00497,Food Outside,Subway,Debit Card,EXPENSE
+TX00498,Food Outside,Swiggy,UPI,EXPENSE
+TX00499,Food Outside,Zomato,UPI,EXPENSE
+TX00500,Exams & Courses,University Exam Fee,Net Banking,EXPENSE
+TX00501,Groceries & Snacks,Blinkit,UPI,EXPENSE
+TX00502,Mess & Tiffin,Annapurna Mess,Net Banking,EXPENSE
+TX00503,Food Outside,Campus Canteen,Canteen Card,EXPENSE
+TX00504,Printing & Projects,Campus Xerox Shop,Cash,EXPENSE
+TX00505,Food Outside,Swiggy,UPI,EXPENSE
+TX00506,Subscriptions,YouTube Premium,UPI,EXPENSE
+TX00507,Food Outside,Campus Canteen,Canteen Card,EXPENSE
+TX00508,Food Outside,Swiggy,UPI,EXPENSE
+TX00509,Printing & Projects,Print Hub,UPI,EXPENSE
+TX00510,Food Outside,Refund - Swiggy,UPI,REFUND
+TX00511,Uncategorised,Raju Bhaiya,UPI,EXPENSE
+TX00512,Tutoring Income,Tuition - Math Coaching,UPI,INCOME
+TX00513,Groceries & Snacks,Local Kirana,Cash,EXPENSE
+TX00514,Mobile & Data,Jio Data Booster,UPI,EXPENSE
+TX00515,Subscriptions,Netflix Share,UPI,EXPENSE
+TX00516,Printing & Projects,Print Hub,UPI,EXPENSE
+TX00517,Groceries & Snacks,Blinkit,UPI,EXPENSE
+TX00518,Gifts & Events,Gift Shop,UPI,EXPENSE
+TX00519,Commute,Metro Card Recharge,UPI,EXPENSE
+TX00520,Commute,Auto Rickshaw,Cash,EXPENSE
+TX00521,Groceries & Snacks,Blinkit,UPI,EXPENSE
+TX00522,Entertainment & Outings,BookMyShow,UPI,EXPENSE
+TX00523,Food Outside,Zomato,UPI,EXPENSE
+TX00524,Internal Transfer,Wallet Top-up,Net Banking,TRANSFER_OUT
+TX00525,Internal Transfer,Wallet Top-up,UPI,TRANSFER_IN
+TX00526,Food Outside,Swiggy,UPI,EXPENSE
+TX00527,Gifts & Events,Gift Shop,UPI,EXPENSE
+TX00528,Food Outside,Zomato,UPI,EXPENSE
+TX00529,Food Outside,Refund - Zomato,UPI,REFUND
+TX00530,Exams & Courses,NPTEL Exam,Net Banking,EXPENSE
+TX00531,Groceries & Snacks,Local Kirana,Cash,EXPENSE
+TX00532,Groceries & Snacks,Local Kirana,Cash,EXPENSE
+TX00533,Gifts & Events,Gift Shop,UPI,EXPENSE
+TX00534,Food Outside,Refund - Zomato,UPI,REFUND
+TX00535,Groceries & Snacks,Refund - Local Kirana,Cash,REFUND
+TX00536,Tutoring Income,Tuition - Rohit,UPI,INCOME
+TX00537,Internal Transfer,ATM Withdrawal,Debit Card,TRANSFER_OUT
+TX00538,Internal Transfer,ATM Withdrawal,Cash,TRANSFER_IN
+TX00539,Uncategorised,Ravi Anna,Cash,EXPENSE
+TX00540,Mobile & Data,Jio Recharge,UPI,EXPENSE
+TX00541,Books & Stationery,Sharma Stationers,UPI,EXPENSE
+TX00542,Commute,Auto Rickshaw,Cash,EXPENSE
+TX00543,Food Outside,Chai Sutta Bar,Cash,EXPENSE
+TX00544,Printing & Projects,Robu Electronics,Debit Card,EXPENSE
+TX00545,Commute,Metro Card Recharge,UPI,EXPENSE
+TX00546,Food Outside,Zomato,UPI,EXPENSE
+TX00547,Groceries & Snacks,Blinkit,UPI,EXPENSE
+TX00548,Food Outside,Campus Canteen,Canteen Card,EXPENSE
+TX00549,Entertainment & Outings,Gaming Cafe,Cash,EXPENSE
+TX00550,Commute,Rapido,UPI,EXPENSE
+TX00551,Uncategorised,Ravi Anna,UPI,EXPENSE
+TX00552,Groceries & Snacks,Blinkit,UPI,EXPENSE
+TX00553,Food Outside,Campus Canteen,Canteen Card,EXPENSE
+TX00554,Internal Transfer,Wallet Top-up,Net Banking,TRANSFER_OUT
+TX00555,Internal Transfer,Wallet Top-up,UPI,TRANSFER_IN
+TX00556,Food Outside,Zomato,UPI,EXPENSE
+TX00557,Printing & Projects,Campus Xerox Shop,Cash,EXPENSE
+TX00558,Allowance,Parent Allowance,Net Banking,INCOME
+TX00559,Room Rent,PG Rent - Mr. Gupta,Net Banking,EXPENSE
+TX00560,Food Outside,Chai Sutta Bar,Cash,EXPENSE
+TX00561,Subscriptions,Spotify,UPI,EXPENSE
+TX00562,Mess & Tiffin,Annapurna Mess,Net Banking,EXPENSE
+TX00563,Tutoring Income,Tuition - Neha,UPI,INCOME
+TX00564,Entertainment & Outings,Gaming Cafe,Cash,EXPENSE
+TX00565,Groceries & Snacks,Zepto,UPI,EXPENSE
+TX00566,Printing & Projects,Print Hub,UPI,EXPENSE
+TX00567,Printing & Projects,Print Hub,UPI,EXPENSE
+TX00568,Food Outside,Zomato,UPI,EXPENSE
+TX00569,Gifts & Events,Birthday Party Contribution,UPI,EXPENSE
+TX00570,Uncategorised,S K Enterprises,Cash,EXPENSE
+TX00571,Food Outside,Swiggy,UPI,EXPENSE
+TX00572,Subscriptions,YouTube Premium,UPI,EXPENSE
+TX00573,Internal Transfer,Canteen Card Recharge,Net Banking,TRANSFER_OUT
+TX00574,Internal Transfer,Canteen Card Recharge,Canteen Card,TRANSFER_IN
+TX00575,Food Outside,Campus Canteen,Canteen Card,EXPENSE
+TX00576,Commute,Auto Rickshaw,Cash,EXPENSE
+TX00577,Food Outside,Chai Sutta Bar,Cash,EXPENSE
+TX00578,Internal Transfer,Wallet Top-up,Net Banking,TRANSFER_OUT
+TX00579,Internal Transfer,Wallet Top-up,UPI,TRANSFER_IN
+TX00580,Books & Stationery,Pustak Mahal Bookstore,UPI,EXPENSE
+TX00581,Printing & Projects,Print Hub,UPI,EXPENSE
+TX00582,Commute,Uber,UPI,EXPENSE
+TX00583,Internal Transfer,Wallet Top-up,Net Banking,TRANSFER_OUT
+TX00584,Internal Transfer,Wallet Top-up,UPI,TRANSFER_IN
+TX00585,Shopping & Clothing,Myntra,UPI,EXPENSE
+TX00586,Food Outside,Campus Canteen,Canteen Card,EXPENSE
+TX00587,Subscriptions,Netflix Share,UPI,EXPENSE
+TX00588,Tutoring Income,Tuition - Math Coaching,UPI,INCOME
+TX00589,Tutoring Income,Tuition - Rohit,UPI,INCOME
+TX00590,Food Outside,Chai Sutta Bar,Cash,EXPENSE
+TX00591,Groceries & Snacks,Local Kirana,Cash,EXPENSE
+TX00592,Mobile & Data,Jio Recharge,UPI,EXPENSE
+TX00593,Gifts & Events,Birthday Party Contribution,UPI,EXPENSE
+TX00594,Internal Transfer,ATM Withdrawal,Debit Card,TRANSFER_OUT
+TX00595,Internal Transfer,ATM Withdrawal,Cash,TRANSFER_IN
+TX00596,Health & Pharmacy,Apollo Pharmacy,Cash,EXPENSE
+TX00597,Groceries & Snacks,Zepto,UPI,EXPENSE
+TX00598,Commute,Auto Rickshaw,Cash,EXPENSE
+TX00599,Subscriptions,Canva Pro,UPI,EXPENSE
+TX00600,Entertainment & Outings,BookMyShow,UPI,EXPENSE
+TX00601,Groceries & Snacks,Zepto,UPI,EXPENSE
+TX00602,Food Outside,Campus Canteen,Canteen Card,EXPENSE
+TX00603,Groceries & Snacks,Local Kirana,Cash,EXPENSE
+TX00604,Shopping & Clothing,Flipkart,UPI,EXPENSE
+TX00605,Internal Transfer,Wallet Top-up,Net Banking,TRANSFER_OUT
+TX00606,Internal Transfer,Wallet Top-up,UPI,TRANSFER_IN
+TX00607,Food Outside,Swiggy,UPI,EXPENSE
+TX00608,Allowance,Parent Allowance,Net Banking,INCOME
+TX00609,Room Rent,PG Rent - Mr. Gupta,Net Banking,EXPENSE
+TX00610,Tutoring Income,Tuition - Math Coaching,UPI,INCOME
+TX00611,Shopping & Clothing,Refund - Flipkart,UPI,REFUND
+TX00612,Subscriptions,Spotify,UPI,EXPENSE
+TX00613,Groceries & Snacks,Blinkit,UPI,EXPENSE
+TX00614,Food Outside,Swiggy,UPI,EXPENSE
+TX00615,Commute,Ola,UPI,EXPENSE
+TX00616,Entertainment & Outings,Gaming Cafe,UPI,EXPENSE
+TX00617,Mess & Tiffin,Annapurna Mess,Net Banking,EXPENSE
+TX00618,Books & Stationery,Sharma Stationers,UPI,EXPENSE
+TX00619,Tutoring Income,Tuition - Math Coaching,UPI,INCOME
+TX00620,Health & Pharmacy,Apollo Pharmacy,Cash,EXPENSE
+TX00621,Tutoring Income,Tuition - Rohit,UPI,INCOME
+TX00622,Subscriptions,YouTube Premium,UPI,EXPENSE
+TX00623,Tutoring Income,Tuition - Rohit,UPI,INCOME
+TX00624,Printing & Projects,Print Hub,UPI,EXPENSE
+TX00625,Commute,Uber,UPI,EXPENSE
+TX00626,Tutoring Income,Tuition - Math Coaching,UPI,INCOME
+TX00627,Subscriptions,Netflix Share,UPI,EXPENSE
+TX00628,Food Outside,Chai Sutta Bar,Cash,EXPENSE
+TX00629,Groceries & Snacks,Local Kirana,Cash,EXPENSE
+TX00630,Food Outside,Dominos,UPI,EXPENSE
+TX00631,Commute,Ola,UPI,EXPENSE
+TX00632,Entertainment & Outings,BookMyShow,UPI,EXPENSE
+TX00633,Gifts & Events,Farewell Fund,UPI,EXPENSE
+TX00634,Mobile & Data,Jio Recharge,UPI,EXPENSE
+TX00635,Food Outside,Zomato,UPI,EXPENSE
+TX00636,Books & Stationery,Pustak Mahal Bookstore,Cash,EXPENSE
+TX00637,Other Income,Savings Interest,Net Banking,INCOME
+TX00638,Food Outside,Swiggy,UPI,EXPENSE

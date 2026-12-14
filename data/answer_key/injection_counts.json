@@ -1,0 +1,19 @@
+{
+  "fmt_iso": 452,
+  "fmt_dmy": 124,
+  "fmt_dmon": 62,
+  "missing_mode": 10,
+  "negative_amounts": 7,
+  "test_entries": 3,
+  "missing_amounts": 4,
+  "zero_amounts": 3,
+  "impossible_dates": 5,
+  "outside_period": 4,
+  "duplicates": 14,
+  "budget_duplicates": 2,
+  "truth_rows": 638,
+  "raw_rows": 671,
+  "orphan_refunds": 2,
+  "refunds": 23,
+  "emergency_parent_transfers": 0
+}

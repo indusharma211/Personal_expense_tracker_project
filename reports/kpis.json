@@ -1,0 +1,107 @@
+{
+  "period": "1 Jul 2025 - 30 Jun 2026",
+  "transactions": 638,
+  "total_income": 216587.86,
+  "gross_expense": 208061.44,
+  "refunds_amount": 8416.35,
+  "refunds_count": 23,
+  "refund_rate_pct": 4.05,
+  "net_expense": 199645.09,
+  "net_savings": 16942.77,
+  "savings_rate_pct": 7.82,
+  "avg_monthly_net_expense": 16637.09,
+  "avg_monthly_income": 18048.99,
+  "months_negative_savings": 5,
+  "highest_month": [
+    "Jan",
+    20481.37
+  ],
+  "lowest_month": [
+    "Oct",
+    10585.8
+  ],
+  "allowance_total": 146000.0,
+  "tutoring_total": 47773.88,
+  "scholarship_total": 20000.0,
+  "other_income_total": 2813.98,
+  "self_earned_share_pct": 32.59,
+  "allowance_coverage_pct": 73.13,
+  "category_net": {
+    "Room Rent": 66000.0,
+    "Mess & Tiffin": 31200.0,
+    "Food Outside": 21041.65,
+    "Shopping & Clothing": 12271.59,
+    "Entertainment & Outings": 12209.89,
+    "Commute": 9936.44,
+    "Groceries & Snacks": 9774.08,
+    "Books & Stationery": 5785.5,
+    "Gifts & Events": 5741.26,
+    "Exams & Courses": 5667.6,
+    "Uncategorised": 5664.89,
+    "Printing & Projects": 4983.67,
+    "Subscriptions": 3813.0,
+    "Mobile & Data": 3686.0,
+    "Health & Pharmacy": 1869.52
+  },
+  "top_category": [
+    "Room Rent",
+    33.06
+  ],
+  "fixed_cost_share_pct": 52.44,
+  "uncategorised_amount": 5664.89,
+  "uncategorised_share_pct": 2.84,
+  "food_delivery_total": 17876.9,
+  "budgets_total": 168,
+  "budgets_breach": 50,
+  "budgets_warning": 64,
+  "budgets_ok": 54,
+  "breach_by_category": {
+    "Food Outside": 7,
+    "Shopping & Clothing": 7,
+    "Gifts & Events": 7,
+    "Groceries & Snacks": 6,
+    "Printing & Projects": 5,
+    "Commute": 4,
+    "Subscriptions": 3,
+    "Entertainment & Outings": 3,
+    "Books & Stationery": 2,
+    "Mobile & Data": 2,
+    "Health & Pharmacy": 2,
+    "Exams & Courses": 1,
+    "Room Rent": 1
+  },
+  "total_budget": 201900.0,
+  "total_budgeted_spend": 193980.2,
+  "worst_overrun": [
+    [
+      "2025-09",
+      "Room Rent"
+    ],
+    5500.0
+  ],
+  "weekday_avg_spend": {
+    "Mon": 649.25,
+    "Tue": 492.93,
+    "Wed": 498.24,
+    "Thu": 487.83,
+    "Fri": 664.45,
+    "Sat": 418.08,
+    "Sun": 780.91
+  },
+  "mode_share_pct": {
+    "Net Banking": 48.93,
+    "UPI": 36.71,
+    "Cash": 6.5,
+    "Debit Card": 5.56,
+    "Canteen Card": 1.24,
+    "Unknown": 1.06
+  },
+  "closing_balances": {
+    "Bank Account": 23404.74,
+    "Canteen Card": 276.98,
+    "Cash": 13.71,
+    "UPI Wallet": 4447.34
+  },
+  "total_closing_balance": 28142.77,
+  "month_end_rows": 9
+}

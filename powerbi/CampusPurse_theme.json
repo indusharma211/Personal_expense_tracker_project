@@ -1,0 +1,16 @@
+{
+  "name": "CampusPurse",
+  "dataColors": [
+    "#FF6B5B",
+    "#FFB547",
+    "#2BB3A3",
+    "#7B5EA7",
+    "#4C9BE8",
+    "#E86AA6",
+    "#8BC34A",
+    "#FF9F68"
+  ],
+  "background": "#FFF8F0",
+  "foreground": "#2E2A3B",
+  "tableAccent": "#7B5EA7"
+}

@@ -1,0 +1,39 @@
+no,group,test,result,detail
+1,Data quality,raw rows = clean rows + rejected rows,PASS,671 = 638 + 33
+2,Data quality,no duplicate transaction ids in the clean file,PASS,
+3,Data quality,every amount is positive and has at most 2 decimals,PASS,
+4,Data quality,no missing required fields,PASS,
+5,Data quality,"types, directions, wallets, modes and categories are all valid values",PASS,
+6,Data quality,every timestamp is inside 1 Jul 2025 <= ts < 1 Jul 2026,PASS,
+7,Data quality,"every rejected row carries a reason, and only the expected reasons occur",PASS,
+8,Data quality,cleaning counts equal the number of defects that were injected,PASS,
+9,Data quality,budgets: 14 categories x 12 months = 168 unique positive rows,PASS,
+10,Edge cases,month-end rows (23:59:59) and first-of-month rows (00:00:00) land in the correct month,PASS,"5 last-second rows, 4 first-second rows"
+11,Edge cases,a BETWEEN <1st> AND <last day> filter would lose month-end rows; the half-open filter keeps them,PASS,BETWEEN would drop 21 rows
+12,Edge cases,rent paid early on 30 Sep counts in September (2 payments) and October has none,PASS,
+13,Edge cases,"refunds: purchase known, never above the purchase, never before it; some cross a month",PASS,"21 linked refunds, 6 cross a month"
+14,Edge cases,"orphan refunds are flagged, kept, and have no reference",PASS,
+15,Edge cases,uncategorised expense is kept and included in every total,PASS,
+16,Edge cases,transfers come in balanced OUT/IN pairs and are excluded from income and expense,PASS,
+17,Edge cases,boundary of the date window: 30 Jun 2025 23:59:59 and 1 Jul 2026 00:00:00 are rejected,PASS,
+18,Reconciliation,monthly income: cleaned data = source answer key (12 months),PASS,12 months match to the paisa
+19,Reconciliation,monthly gross_expense: cleaned data = source answer key (12 months),PASS,12 months match to the paisa
+20,Reconciliation,monthly refunds: cleaned data = source answer key (12 months),PASS,12 months match to the paisa
+21,Reconciliation,monthly net_expense: cleaned data = source answer key (12 months),PASS,12 months match to the paisa
+22,Reconciliation,monthly net_savings: cleaned data = source answer key (12 months),PASS,12 months match to the paisa
+23,Reconciliation,monthly txn_count: cleaned data = source answer key (12 months),PASS,12 months match to the paisa
+24,Reconciliation,category x month net spend = answer key for every pair,PASS,158 category-months match
+25,Reconciliation,wallet closing balances = answer key,PASS,
+26,Reconciliation,cleaned category = true category for every row (keyword rules recover all blank tags),PASS,638 of 638 rows correct (210 by keyword)
+27,Reconciliation,merchant normalisation recovers the true merchant name for every row,PASS,
+28,Budget engine (mirror of PL/SQL),"status boundaries: 74.999 % OK, 75 % WARNING, 100 % WARNING, 100.001 % BREACH",PASS,
+29,Budget engine (mirror of PL/SQL),BREACH + WARNING + OK = 168 category-months and match kpis.json,PASS,"BREACH 50, WARNING 64, OK 54"
+30,Budget engine (mirror of PL/SQL),status computed from the answer key (truth) equals status computed from cleaned data,PASS,
+31,Budget engine (mirror of PL/SQL),a refund can clear a breach (engine scenario),PASS,
+32,Budget engine (mirror of PL/SQL),"a refund received next month lowers that month, not the purchase month",PASS,
+33,SQL scripts (static),all SQL scripts exist,PASS,
+34,SQL scripts (static),"load script inserts exactly the clean rows (365 dates, 4 wallets, 20 categories, 6 modes)",PASS,
+35,SQL scripts (static),total amount inside the fact INSERTs equals the clean file to the paisa,PASS,
+36,SQL scripts (static),"schema has 7 tables, constraints for amount>0, debit/credit, unique budget; trigger is a compound trigger",PASS,
+37,SQL scripts (static),PL/SQL test script expects the same breach/warning counts as the Python engine,PASS,
+38,SQL scripts (static),"view and package use the same rule (75 % warning, strictly-above-100 % breach)",PASS,
